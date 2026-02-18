@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Título SEO e Meta descrição aprimorados -->
+  <title>Nordeste Growth · crescimento digital para negócios locais</title>
+  <meta name="description" content="Estratégia, tráfego e conversão para pequenos e médios negócios do Nordeste. Atraia clientes da sua cidade e transforme Instagram em vendas no WhatsApp.">
+  <meta name="keywords" content="Marketing digital Nordeste, agência de crescimento, gestão de Instagram, tráfego pago local, WhatsApp Business, landing pages">
+  <!-- Open Graph / redes sociais -->
+  <meta property="og:title" content="Nordeste Growth · Crescimento digital para negócios locais">
+  <meta property="og:description" content="Estratégia, tráfego e conversão para negócios locais do Nordeste. Da atração à venda no WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://nordestegrowth.digital">
+  <meta property="og:image" content="https://nordestegrowth.digital/og-image.jpg">
+  <!-- robots -->
+  <meta name="robots" content="index,follow">
+  <!-- favicon simples (svg embed) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230D1B2A'/%3E%3Ctext x='18' y='72' font-family='Inter' font-weight='700' font-size='64' fill='%23F77F00'%3ENG%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+  <!-- preconnect CDN -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <!-- Fonte moderna e ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ---- RESET E BASE ---- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #0D1B2A;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    :root {
+      --azul-escuro: #0D1B2A;
+      --laranja: #F77F00;
+      --branco: #FFFFFF;
+      --cinza-claro: #f8fafc;
+      --cinza-borda: #e9edf2;
+    }
+
+    /* ---- TIPOGRAFIA UTILITÁRIA ---- */
+    h1, h2, h3, h4 {
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+    }
+    .subtitulo {
+      color: #2d3a4a;
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .badge-autoridade {
+      background: rgba(247,127,0,0.08);
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-weight: 600;
+      color: var(--laranja);
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+    .frase-autoridade {
+      font-size: 1rem;
+      font-weight: 500;
+      border-left: 4px solid var(--laranja);
+      padding-left: 1.2rem;
+      background: #f6f9ff;
+      border-radius: 0 8px 8px 0;
+    }
+    .mt-2 { margin-top: 2rem; }
+    .mb-2 { margin-bottom: 2rem; }
+
+    /* ---- BOTÕES ---- */
+    .btn {
+      display: inline-block;
+      background-color: var(--laranja);
+      color: var(--branco);
+      font-weight: 600;
+      padding: 0.9rem 2.2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(247, 127, 0, 0.2);
+    }
+    .btn:hover {
+      background-color: #e06e00;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 25px rgba(247, 127, 0, 0.3);
+    }
+    .btn-outline {
+      background-color: transparent;
+      border: 2px solid var(--laranja);
+      color: var(--azul-escuro);
+      box-shadow: none;
+    }
+    .btn-outline:hover {
+      background-color: rgba(247,127,0,0.05);
+      color: var(--azul-escuro);
+    }
+    .btn-whatsapp {
+      background-color: #25D366;
+      box-shadow: 0 8px 18px rgba(37, 211, 102, 0.2);
+      margin-left: 1rem;
+    }
+    .btn-whatsapp:hover {
+      background-color: #1da85c;
+    }
+    .btn-whatsapp-header {
+      background-color: #25D366;
+      color: white;
+      padding: 0.5rem 1.2rem;
+      font-size: 0.9rem;
+      margin-left: 1rem;
+    }
+
+    /* ---- HEADER E LOGO ---- */
+    header {
+      background-color: var(--branco);
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--cinza-borda);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+    }
+    .logo-image {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .logo-nordeste {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--azul-escuro);
+      letter-spacing: -0.5px;
+    }
+    .logo-growth {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--laranja);
+      letter-spacing: -0.3px;
+      margin-top: -5px;
+    }
+    @media (max-width: 480px) {
+      .logo-nordeste { font-size: 1.6rem; }
+      .logo-growth { font-size: 1.4rem; }
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+    }
+    .nav-links a {
+      margin-left: 2rem;
+      text-decoration: none;
+      font-weight: 500;
+      color: var(--azul-escuro);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover {
+      color: var(--laranja);
+    }
+
+    /* menu mobile */
+    .menu-hamburguer {
+      font-size: 2rem;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      display: none;
+      color: var(--azul-escuro);
+    }
+
+    /* ---- HERO ---- */
+    .hero {
+      padding: 5rem 0 4rem;
+      background: linear-gradient(145deg, #ffffff 60%, #f4f8ff 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: 3.4rem;
+      color: var(--azul-escuro);
+      margin-bottom: 1.2rem;
+    }
+    .hero .destaque {
+      color: var(--laranja);
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #2d3a4a;
+      margin-bottom: 2rem;
+    }
+    .selo {
+      margin-top: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .selo i {
+      color: var(--laranja);
+      font-size: 1.4rem;
+    }
+    .hero-img {
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320"><path fill="%23F77F00" d="M200 50c70 0 130 40 160 100 30 60 10 130-40 170-50 40-130 40-190 10-60-30-100-90-80-150 20-60 80-100 150-130z" opacity="0.1"/><path fill="%230D1B2A" d="M200 90c50 0 90 30 110 70 20 40 10 90-30 120-40 30-100 30-140 10-40-20-70-60-60-100 10-40 50-70 120-100z" opacity="0.2"/><circle cx="200" cy="150" r="80" fill="%23F77F00" opacity="0.15"/><text x="100" y="200" font-family="Inter" font-weight="700" fill="%230D1B2A" font-size="28">🚀</text></svg>') no-repeat center;
+      background-size: contain;
+      height: 300px;
+    }
+
+    /* ---- SEÇÕES COMUNS ---- */
+    .dores { background-color: var(--cinza-claro); padding: 4rem 0; }
+    .cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; }
+    .card {
+      background: var(--branco); padding: 2rem 1.8rem; border-radius: 28px;
+      box-shadow: 0 10px 30px rgba(13,27,42,0.05); transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 40px rgba(247,127,0,0.1);
+    }
+    .card i { font-size: 2.5rem; color: var(--laranja); margin-bottom: 1.2rem; }
+
+    .solucao { padding: 4rem 0; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+    .lista-check li {
+      list-style: none; margin-bottom: 0.9rem; font-weight: 500; display: flex; gap: 0.6rem;
+    }
+    .lista-check i { color: var(--laranja); }
+
+    .servicos { background-color: var(--azul-escuro); color: white; padding: 4rem 0; }
+    .cards-servicos {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 1.8rem;
+    }
+    .card-servico {
+      background: rgba(255,255,255,0.05); backdrop-filter: blur(4px); padding: 2rem 1.2rem;
+      border-radius: 24px; border: 1px solid rgba(247,127,0,0.3);
+    }
+    .card-servico i { font-size: 2rem; color: var(--laranja); margin-bottom: 1rem; }
+
+    .diferenciais { padding: 4rem 0; }
+    .grid-dif { display: grid; grid-template-columns: repeat(3,1fr); gap: 2.5rem; text-align: center; }
+    .item-dif i { font-size: 2.7rem; color: var(--laranja); margin-bottom: 1rem; }
+
+    .depoimentos { background-color: var(--cinza-claro); padding: 4rem 0; }
+    .cards-depo { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; }
+    .depo { background: white; border-radius: 30px; padding: 2rem; box-shadow: 0 5px 15px rgba(0,0,0,0.02); font-style: italic; }
+    .depo img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; margin-right: 1rem; }
+    .cliente-info { display: flex; align-items: center; margin-top: 1.5rem; font-style: normal; font-weight: 600; }
+
+    .processo { padding: 4rem 0; }
+    .passos { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; counter-reset: passo; }
+    .passo {
+      flex: 1 1 200px; background: white; border: 1px solid var(--cinza-borda); border-radius: 32px;
+      padding: 2rem 1.5rem; position: relative; box-shadow: 0 10px 18px rgba(13,27,42,0.02);
+    }
+    .passo::before {
+      counter-increment: passo; content: counter(passo); background: var(--laranja); color: white;
+      width: 40px; height: 40px; border-radius: 40px; display: flex; align-items: center;
+      justify-content: center; font-weight: 700; margin-bottom: 1.5rem;
+    }
+
+    .faq { padding: 4rem 0; background: var(--branco); }
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3rem; }
+    .faq-item { border-bottom: 1px dashed var(--cinza-borda); padding-bottom: 1.2rem; }
+    .faq-item h4 { margin-bottom: 0.5rem; color: var(--azul-escuro); font-size: 1.2rem; }
+    .faq-item p { color: #3a4a5a; }
+
+    /* FORMULÁRIO DE CONTATO INTEGRADO AO WHATSAPP */
+    .contato-form {
+      padding: 4rem 0;
+      background: linear-gradient(145deg, #ffffff 60%, #f4f8ff 100%);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .form-info h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+    }
+    .form-info .beneficio-list {
+      margin: 2rem 0;
+    }
+    .beneficio-list li {
+      list-style: none;
+      margin-bottom: 1rem;
+      display: flex;
+      gap: 0.8rem;
+      font-weight: 500;
+    }
+    .beneficio-list i {
+      color: var(--laranja);
+      font-size: 1.3rem;
+    }
+    .form-fields {
+      background: white;
+      padding: 2.5rem;
+      border-radius: 40px;
+      box-shadow: 0 20px 40px rgba(13,27,42,0.05);
+    }
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: var(--azul-escuro);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.9rem 1.2rem;
+      border: 1px solid var(--cinza-borda);
+      border-radius: 30px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--laranja);
+      box-shadow: 0 0 0 3px rgba(247,127,0,0.1);
+    }
+    .form-group textarea {
+      height: 120px;
+      resize: vertical;
+    }
+
+    /* OFERTA ESPECIAL (pré-CTA) */
+    .oferta {
+      background: linear-gradient(135deg, #f1f6ff 0%, #ffffff 100%);
+      padding: 3rem 0;
+      border-top: 1px solid var(--cinza-borda);
+      border-bottom: 1px solid var(--cinza-borda);
+    }
+    .oferta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      text-align: center;
+    }
+    .oferta-item i {
+      font-size: 2.5rem;
+      color: var(--laranja);
+      background: white;
+      padding: 1rem;
+      border-radius: 60px;
+      box-shadow: 0 10px 20px rgba(247,127,0,0.1);
+    }
+    .oferta-item h4 {
+      margin: 1rem 0 0.5rem;
+      color: var(--azul-escuro);
+    }
+
+    /* CTA final */
+    .cta-final {
+      background-color: var(--azul-escuro); color: white; padding: 5rem 0; text-align: center;
+    }
+    .cta-final h2 { color: white; max-width: 700px; margin: 0 auto; }
+
+    /* rodapé */
+    footer {
+      background-color: #0b1724; color: #bbb; padding: 2.5rem 0;
+    }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2rem;
+    }
+    footer a { color: #ddd; text-decoration: none; transition: color 0.2s; }
+    footer a:hover { color: var(--laranja); }
+    .social a { margin-right: 1.2rem; font-size: 1.4rem; }
+
+    /* ---- RESPONSIVIDADE ---- */
+    @media (max-width: 900px) {
+      .hero-grid, .grid-2, .form-grid { grid-template-columns: 1fr; }
+      .cards, .grid-dif, .cards-depo, .faq-grid, .footer-grid, .oferta-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .nav-links { display: none; }
+      .menu-hamburguer { display: block; }
+    }
+    @media (max-width: 600px) {
+      .cards, .grid-dif, .cards-depo, .faq-grid, .footer-grid, .oferta-grid {
+        grid-template-columns: 1fr;
+      }
+      h2 { font-size: 1.8rem; }
+      .hero h1 { font-size: 2.5rem; }
+      .btn-whatsapp { margin-left: 0; margin-top: 1rem; }
+    }
+
+    .nav-links.mobile-open {
+      display: block !important;
+      position: absolute; top: 70px; right: 20px; background: white; padding: 1rem;
+      border: 1px solid #e9edf2; border-radius: 16px; box-shadow: 0 12px 30px rgba(13,27,42,0.10);
+      z-index: 1000;
+    }
+    .nav-links.mobile-open a { display: block; margin: 0.8rem 0; }
+
+    .fade-in { animation: fadeIn 0.8s ease; }
+    @keyframes fadeIn { 0% { opacity: 0; transform: translateY(10px); } 100% { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo-image">
+        <span class="logo-nordeste">Nordeste</span>
+        <span class="logo-growth">Growth</span>
+      </div>
+      <nav class="nav-links" id="mainNav">
+        <a href="#problema">Dores</a>
+        <a href="#solucao">Solução</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+        <a href="https://wa.me/5588999999999?text=Oi!%20Quero%20um%20diagn%C3%B3stico%20para%20meu%20neg%C3%B3cio%20em%20Nova%20Olinda%2FCE." class="btn btn-whatsapp btn-whatsapp-header" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </nav>
+      <button class="menu-hamburguer" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="fade-in">
+        <div class="badge-autoridade">estratégia que gera resultado no Nordeste</div>
+        <h1>Atraia clientes da sua cidade e transforme o Instagram <span class="destaque">em vendas no WhatsApp</span></h1>
+        <p class="subtitulo" style="margin-bottom:2rem;">Chega de postar por postar. Nós estruturamos sua presença digital com estratégia personalizada — da atração à conversão.</p>
+        <div>
+          <a href="https://wa.me/5588999999999?text=Oi!%20Quero%20um%20diagn%C3%B3stico%20para%20meu%20neg%C3%B3cio%20em%20Nova%20Olinda%2FCE." class="btn" target="_blank" rel="noopener noreferrer">QUERO DIAGNÓSTICO EM 24H <i class="fas fa-arrow-right" style="margin-left:8px;"></i></a>
+          <a href="#servicos" class="btn btn-outline">VER SERVIÇOS</a>
+        </div>
+        <div class="selo">
+          <i class="fas fa-circle-check"></i><span>Diagnóstico + plano de ação em 24h</span>
+          <i class="fas fa-circle-check" style="margin-left:1rem;"></i><span>Atendimento rápido no WhatsApp</span>
+        </div>
+        <p class="frase-autoridade mt-2">“Estratégia de verdade vai além de postar: é conversão, posicionamento e tráfego inteligente.”</p>
+      </div>
+      <div class="hero-img"></div>
+    </div>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section id="problema" class="dores">
+    <div class="container">
+      <h2>Parece familiar?</h2>
+      <p class="subtitulo">Pequenos negócios locais enfrentam barreiras que impedem o crescimento.</p>
+      <div class="cards">
+        <div class="card"><i class="fas fa-chart-line"></i><h3>Falta de vendas constantes</h3><p>Sem estratégia digital, as vendas viram uma montanha-russa. Você merece previsibilidade.</p></div>
+        <div class="card"><i class="fab fa-instagram"></i><h3>Instagram mal otimizado</h3><p>Perfil bonito, mas sem conversão? Seguidores que não compram. Isso muda agora.</p></div>
+        <div class="card"><i class="fas fa-compass"></i><h3>Falta de estratégia digital</h3><p>Postar por postar não traz resultado. Sem direção, o digital não vende.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUÇÃO -->
+  <section id="solucao" class="solucao">
+    <div class="container grid-2">
+      <div>
+        <h2>Como transformamos seu negócio</h2>
+        <ul class="lista-check">
+          <li><i class="fas fa-check-circle"></i> <strong>Estratégia:</strong> diagnóstico completo e plano de ação sob medida</li>
+          <li><i class="fas fa-check-circle"></i> <strong>Posicionamento:</strong> sua marca vista como referência na região</li>
+          <li><i class="fas fa-check-circle"></i> <strong>Conversão:</strong> funil que transforma visita em cliente</li>
+          <li><i class="fas fa-check-circle"></i> <strong>Tráfego qualificado:</strong> pessoas certas, anúncios inteligentes</li>
+        </ul>
+      </div>
+      <div style="background-color:var(--laranja); border-radius:50px; padding:2rem; color:white; box-shadow:0 20px 40px rgba(247,127,0,0.2);">
+        <i class="fas fa-bullseye" style="font-size:3rem; margin-bottom:1rem;"></i>
+        <h3 style="color:white;">foco em resultado local</h3>
+        <p>Não adianta tráfego nacional se o seu cliente está na esquina. Nossa inteligência é geográfica.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="servicos">
+    <div class="container">
+      <h2>Serviços que fazem a máquina girar</h2>
+      <div class="cards-servicos">
+        <div class="card-servico"><i class="fab fa-instagram"></i><h3>Gestão de Instagram</h3><p>Criação de conteúdo + estratégia de conversão direto no direct.</p></div>
+        <div class="card-servico"><i class="fas fa-ad"></i><h3>Tráfego pago local</h3><p>Anúncios para pessoas da sua região prontas para comprar.</p></div>
+        <div class="card-servico"><i class="fas fa-cart-shopping"></i><h3>Estratégia de vendas</h3><p>Funil de vendas, copywriting e objeções.</p></div>
+        <div class="card-servico"><i class="fab fa-whatsapp"></i><h3>WhatsApp Business</h3><p>Catálogo, etiquetas, mensagens automáticas e vendas.</p></div>
+        <div class="card-servico"><i class="fas fa-laptop-code"></i><h3>Landing pages</h3><p>Pages de alta conversão para captar leads.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="diferenciais" class="diferenciais">
+    <div class="container">
+      <h2>Nossos diferenciais</h2>
+      <div class="grid-dif">
+        <div class="item-dif"><i class="fas fa-store"></i><h3>Foco em negócios locais</h3><p>Conhecemos a cultura e o comportamento do consumidor nordestino.</p></div>
+        <div class="item-dif"><i class="fas fa-pencil-ruler"></i><h3>Estratégia personalizada</h3><p>Nada de pacotes prontos. Cada negócio tem um plano único.</p></div>
+        <div class="item-dif"><i class="fas fa-seedling"></i><h3>Crescimento sustentável</h3><p>Resultados consistentes, sem picos ilusórios.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos">
+    <div class="container">
+      <h2>Quem já cresce com a gente</h2>
+      <div class="cards-depo">
+        <div class="depo"><i class="fas fa-quote-left" style="color:var(--laranja); opacity:0.5; font-size:1.8rem;"></i><p>“Em 3 meses, nosso faturamento dobrou com a gestão de tráfego local.”</p><div class="cliente-info"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Ccircle cx='25' cy='25' r='25' fill='%230D1B2A' /%3E%3Ctext x='15' y='35' fill='%23F77F00' font-size='26' font-family='Inter'%3EM%3C/text%3E%3C/svg%3E" alt="avatar"><div><strong>Marina Costa</strong><br>Açaí Nordeste</div></div></div>
+        <div class="depo"><i class="fas fa-quote-left" style="color:var(--laranja); opacity:0.5; font-size:1.8rem;"></i><p>“Meu Instagram era só um mural. Agora é uma máquina de vendas.”</p><div class="cliente-info"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Ccircle cx='25' cy='25' r='25' fill='%230D1B2A' /%3E%3Ctext x='13' y='36' fill='%23F77F00' font-size='26' font-family='Inter'%3EJ%3C/text%3E%3C/svg%3E" alt="avatar"><div><strong>João Melo</strong><br>Ótica Solar</div></div></div>
+        <div class="depo"><i class="fas fa-quote-left" style="color:var(--laranja); opacity:0.5; font-size:1.8rem;"></i><p>“Landing page + tráfego pago: mais de 50 leads em duas semanas.”</p><div class="cliente-info"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Ccircle cx='25' cy='25' r='25' fill='%230D1B2A' /%3E%3Ctext x='10' y='36' fill='%23F77F00' font-size='26' font-family='Inter'%3EC%3C/text%3E%3C/svg%3E" alt="avatar"><div><strong>Carla Dantas</strong><br>Clínica Bem-Estar</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO -->
+  <section class="processo">
+    <div class="container">
+      <h2>Como ativamos o crescimento</h2>
+      <div class="passos">
+        <div class="passo"><h3>Diagnóstico</h3><p>Análise de marca, concorrentes e oportunidades locais.</p></div>
+        <div class="passo"><h3>Estratégia sob medida</h3><p>Plano de ação com metas, canais e cronograma.</p></div>
+        <div class="passo"><h3>Execução & otimização</h3><p>Mão na massa com criativos, tráfego e conversão.</p></div>
+        <div class="passo"><h3>Escala sustentável</h3><p>Acompanhamento e ajustes para crescimento contínuo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <h2>Perguntas frequentes</h2>
+      <div class="faq-grid">
+        <div class="faq-item"><h4>💰 Quanto custa?</h4><p>Diagnóstico sem compromisso e proposta personalizada.</p></div>
+        <div class="faq-item"><h4>⏱️ Em quanto tempo dá resultado?</h4><p>Primeiros resultados entre 30 e 60 dias.</p></div>
+        <div class="faq-item"><h4>📍 Atendem Nova Olinda/CE?</h4><p>Sim, nossa base é Nova Olinda e atendemos todo o Nordeste.</p></div>
+        <div class="faq-item"><h4>📢 Preciso investir em anúncio?</h4><p>Adequamos à sua realidade e objetivo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO DE CONTATO INTEGRADO AO WHATSAPP -->
+  <section id="contato" class="contato-form">
+    <div class="container">
+      <div class="form-grid">
+        <div class="form-info">
+          <h3>Vamos acelerar seu negócio?</h3>
+          <p class="subtitulo" style="margin-bottom:1rem;">Preencha o formulário e receba um diagnóstico personalizado em até 24h.</p>
+          <ul class="beneficio-list">
+            <li><i class="fas fa-check-circle"></i> Análise completa da sua presença digital</li>
+            <li><i class="fas fa-check-circle"></i> Estratégia personalizada para seu negócio</li>
+            <li><i class="fas fa-check-circle"></i> Plano de ação com cronograma</li>
+            <li><i class="fas fa-check-circle"></i> Primeiros passos para começar a vender mais</li>
+          </ul>
+          <div style="margin-top:2rem;">
+            <p><i class="fab fa-whatsapp" style="color:var(--laranja); font-size:1.5rem;"></i> <strong>Atendimento rápido:</strong> (88) 99999-9999</p>
+          </div>
+        </div>
+        <div class="form-fields">
+          <form id="contactForm" onsubmit="event.preventDefault(); enviarWhatsApp()">
+            <div class="form-group">
+              <label for="nome">Nome completo *</label>
+              <input type="text" id="nome" name="nome" required>
+            </div>
+            <div class="form-group">
+              <label for="empresa">Nome da empresa</label>
+              <input type="text" id="empresa" name="empresa">
+            </div>
+            <div class="form-group">
+              <label for="cidade">Cidade *</label>
+              <input type="text" id="cidade" name="cidade" required value="Nova Olinda/CE">
+            </div>
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp *</label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="(88) 99999-9999" required>
+            </div>
+            <div class="form-group">
+              <label for="servico">Serviço de interesse</label>
+              <select id="servico" name="servico">
+                <option value="Gestão de Instagram">Gestão de Instagram</option>
+                <option value="Tráfego pago local">Tráfego pago local</option>
+                <option value="Estratégia de vendas">Estratégia de vendas</option>
+                <option value="WhatsApp Business">WhatsApp Business</option>
+                <option value="Landing pages">Landing pages</option>
+                <option value="Diagnóstico completo">Diagnóstico completo</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem (opcional)</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Conte um pouco sobre seu negócio..."></textarea>
+            </div>
+            <button type="submit" class="btn" style="width:100%;"><i class="fab fa-whatsapp"></i> ENVIAR PELO WHATSAPP</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA ESPECIAL -->
+  <section class="oferta">
+    <div class="container">
+      <div class="oferta-grid">
+        <div class="oferta-item"><i class="fas fa-clipboard-list"></i><h4>Diagnóstico gratuito</h4><p>Análise inicial sem custo</p></div>
+        <div class="oferta-item"><i class="fas fa-clock"></i><h4>Plano de ação em 24h</h4><p>Após diagnóstico, você recebe um plano</p></div>
+        <div class="oferta-item"><i class="fas fa-tag"></i><h4>Vagas limitadas</h4><p>Apenas 4 vagas por semana para atendimento personalizado</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <div class="container">
+      <h2>Pronto para atrair clientes da sua cidade e vender mais?</h2>
+      <a href="https://wa.me/5588999999999?text=Oi!%20Quero%20um%20diagn%C3%B3stico%20para%20meu%20neg%C3%B3cio%20em%20Nova%20Olinda%2FCE." class="btn" target="_blank" rel="noopener noreferrer">FALAR NO WHATSAPP</a>
+      <p style="margin-top:1.5rem;"><i class="fas fa-phone-alt" style="margin-right:0.5rem;"></i>Diagnóstico preliminar em até 24h via WhatsApp</p>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="logo-image" style="margin-bottom:1rem;">
+          <span class="logo-nordeste" style="color:white;">Nordeste</span>
+          <span class="logo-growth" style="color:var(--laranja);">Growth</span>
+        </div>
+        <p>Estratégia e marketing digital para negócios locais do Nordeste.</p>
+        <div class="social">
+          <a href="https://instagram.com/nordestegrowth" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://linkedin.com/company/nordestegrowth" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/5588999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div><h4>Serviços</h4><p>Gestão de Instagram</p><p>Tráfego pago local</p><p>Estratégia de vendas</p><p>WhatsApp Business</p></div>
+      <div><h4>Contato</h4><p><i class="fas fa-envelope"></i> oi@nordestegrowth.digital</p><p><i class="fas fa-phone"></i> (88) 99999-9999</p><p>Nova Olinda/CE · Nordeste</p></div>
+      <div><h4>Legal</h4><p>Política de privacidade</p><p>Termos de uso</p><p>© <span id="year"></span> Nordeste Growth</p></div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      // Menu mobile
+      const btn = document.getElementById('menuToggle');
+      const nav = document.getElementById('mainNav');
+      if (btn && nav) {
+        btn.addEventListener('click', () => {
+          const isOpen = nav.classList.toggle('mobile-open');
+          btn.setAttribute('aria-expanded', String(isOpen));
+        });
+        document.addEventListener('click', (e) => {
+          const clickedInsideNav = nav.contains(e.target);
+          const clickedButton = btn.contains(e.target);
+          if (!clickedInsideNav && !clickedButton) {
+            nav.classList.remove('mobile-open');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+        window.addEventListener('resize', () => {
+          if (window.innerWidth > 900) {
+            nav.classList.remove('mobile-open');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+        nav.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            if (window.innerWidth <= 900) {
+              nav.classList.remove('mobile-open');
+              btn.setAttribute('aria-expanded', 'false');
+            }
+          });
+        });
+      }
+
+      // Ano automático
+      const yearSpan = document.getElementById('year');
+      if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+
+      // Função do formulário integrado ao WhatsApp
+      window.enviarWhatsApp = function() {
+        const nome = document.getElementById('nome').value.trim();
+        const empresa = document.getElementById('empresa').value.trim();
+        const cidade = document.getElementById('cidade').value.trim();
+        const whatsapp = document.getElementById('whatsapp').value.trim();
+        const servico = document.getElementById('servico').value;
+        const mensagem = document.getElementById('mensagem').value.trim();
+
+        if (!nome || !cidade || !whatsapp) {
+          alert('Por favor, preencha nome, cidade e WhatsApp.');
+          return;
+        }
+
+        let texto = `Olá! Gostaria de um diagnóstico para meu negócio.%0A%0A`;
+        texto += `*Nome*: ${nome}%0A`;
+        if (empresa) texto += `*Empresa*: ${empresa}%0A`;
+        texto += `*Cidade*: ${cidade}%0A`;
+        texto += `*WhatsApp*: ${whatsapp}%0A`;
+        texto += `*Serviço de interesse*: ${servico}%0A`;
+        if (mensagem) texto += `*Mensagem*: ${mensagem}%0A`;
+
+        const url = `https://wa.me/5588999999999?text=${texto}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      };
+    })();
+  </script>
+</body>
+</html>
